@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">MovieBox TV</string>
+    <string name="splash_title">MovieBox TV</string>
+    <string name="splash_subtitle">Ваш домашний кинотеатр на Smart TV</string>
+    <string name="welcome_title">Добро пожаловать</string>
+    <string name="welcome_subtitle">Авторизуйтесь, чтобы открыть каналы и подборки фильмов</string>
+    <string name="email_hint">Логин или email</string>
+    <string name="password_hint">Пароль</string>
+    <string name="sign_in">Войти</string>
+    <string name="empty_fields_error">Заполните оба поля для входа</string>
+    <string name="catalog_title">Каналы и жанры</string>
+    <string name="catalog_subtitle">Выберите канал и найдите фильм по названию</string>
+    <string name="search_hint">Поиск фильма в выбранном канале</string>
+    <string name="loading_movies">Загружаем фильмы канала…</string>
+    <string name="retry">Повторить</string>
+    <string name="details_close">Закрыть</string>
+    <string name="movie_poster">Постер фильма</string>
+    <string name="genre_action">Экшен</string>
+    <string name="genre_comedy">Комедия</string>
+    <string name="genre_scifi">Фантастика</string>
+    <string name="genre_drama">Драма</string>
+    <string name="channel_label">Канал</string>
+    <string name="rating_template">IMDb %1$s</string>
+    <string name="year_runtime_template">%1$s • %2$s</string>
+    <string name="search_empty">По вашему запросу ничего не найдено</string>
+    <string name="search_error">Не удалось загрузить фильмы. Проверьте интернет или API-ключ.</string>
+    <string name="omdb_api_key">3b3ff280</string>
+    <string name="movie_not_available">Нет данных</string>
+    <string name="plot_title">Описание</string>
+    <string name="info_title">Информация</string>
+</resources>

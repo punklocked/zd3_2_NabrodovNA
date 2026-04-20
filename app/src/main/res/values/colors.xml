@@ -1,0 +1,15 @@
+<resources>
+    <color name="midnight">#09111D</color>
+    <color name="ocean">#102946</color>
+    <color name="panel">#1A2D46</color>
+    <color name="panel_light">#243D5B</color>
+    <color name="accent">#39C0BA</color>
+    <color name="accent_dark">#238D88</color>
+    <color name="warning">#F9C74F</color>
+    <color name="text_primary">#F5F7FA</color>
+    <color name="text_secondary">#B7C4D6</color>
+    <color name="text_hint">#7F95B0</color>
+    <color name="outline">#35506F</color>
+    <color name="overlay">#D9121E2C</color>
+    <color name="black_50">#80000000</color>
+</resources>
